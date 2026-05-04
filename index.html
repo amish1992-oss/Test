@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nan's Hospital Visits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="header-icon">🏥</div>
+            <div>
+                <h1>Nan's Visitors</h1>
+                <p class="subtitle">Hospital Visit Tracker</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Today's summary — only shown when today is within the tracked range -->
+        <section id="today-summary" class="today-card hidden">
+            <p class="today-label">TODAY'S VISITORS</p>
+            <p id="today-text"></p>
+        </section>
+
+        <!-- One card per day, injected by script.js -->
+        <div id="dates-container"></div>
+
+        <!-- Bottom actions -->
+        <div class="actions">
+            <button id="copy-btn" class="btn btn-copy">📋 Copy Schedule</button>
+            <button id="reset-btn" class="btn btn-reset">🔄 Reset All</button>
+        </div>
+
+    </main>
+
+    <!-- Clipboard / confirmation toast -->
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
